@@ -1,0 +1,36 @@
+chain_name,beverage_name,standard_size,serving_volume_fl_oz,total_calories,total_carbohydrates_g,added_sugars_g,sugar_teaspoons_equiv,default_milk_type,added_vegetable_oil_status,oil_source,estimated_annual_added_sugar_lbs_4x_week,estimated_annual_spend_usd_4x_week,primary_evidence_source
+Starbucks,Iced Matcha Tea Latte,Grande,16,200,29,25,6.0,2% Milk,No added oil (standard dairy),None,22.9,1341.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Matcha Tea Latte with Oatmilk,Grande,16,200,34,28,6.7,Oatmilk (Oatly Barista),Contains added oil,Canola / Rapeseed oil in oatmilk,25.7,1487.2,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Chai Tea Latte,Grande,16,240,45,42,10.0,2% Milk,No added oil (standard dairy),None,38.5,1341.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Chai Tea Latte with Oatmilk,Grande,16,240,48,44,10.5,Oatmilk (Oatly Barista),Contains added oil,Canola / Rapeseed oil in oatmilk,40.3,1487.2,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Caramel Macchiato,Grande,16,250,37,34,8.1,2% Milk,No added oil (standard dairy),None,31.2,1445.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Brown Sugar Oatmilk Shaken Espresso,Grande,16,120,20,12,2.9,Oatmilk (Oatly Barista),Contains added oil,Canola / Rapeseed oil in oatmilk,11.0,1445.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced White Chocolate Mocha,Grande,16,420,55,48,11.4,2% Milk + Whipped Cream,No added oil (dairy fat),None,44.0,1549.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Caffe Mocha,Grande,16,350,39,30,7.1,2% Milk + Whipped Cream,No added oil (dairy fat),None,27.5,1487.2,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Iced Vanilla Latte,Grande,16,190,31,28,6.7,2% Milk,No added oil (standard dairy),None,25.7,1393.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Vanilla Sweet Cream Cold Brew,Grande,16,110,14,14,3.3,Vanilla Sweet Cream (Heavy cream/milk),No added oil (dairy fat),None,12.8,1341.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Salted Caramel Cream Cold Brew,Grande,16,220,24,23,5.5,Vanilla Sweet Cream + Salted Foam,No added oil (dairy fat),None,21.1,1445.6,Starbucks Official Beverage Nutrition Table 2026
+Starbucks,Matcha Creme Frappuccino,Grande,16,420,62,61,14.5,Whole Milk + Whipped Cream,No added oil (dairy fat),None,55.9,1487.2,Starbucks Official Beverage Nutrition Table 2026
+Dunkin,Iced Matcha Latte,Medium,24,250,40,32,7.6,Whole Milk,No added oil (standard dairy),None,29.3,1185.6,Dunkin Official Nutrition Catalog 2026
+Dunkin,Iced Matcha Latte with Oatmilk,Medium,24,260,48,38,9.0,Oatmilk (Planet Oat Barista),Contains added oil,Sunflower oil in oatmilk,34.8,1310.4,Dunkin Official Nutrition Catalog 2026
+Dunkin,Iced Chai Latte,Medium,24,280,52,45,10.7,Whole Milk,No added oil (standard dairy),None,41.3,1185.6,Dunkin Official Nutrition Catalog 2026
+Dunkin,Iced Caramel Swirl Macchiato,Medium,24,290,48,41,9.8,Whole Milk,No added oil (standard dairy),None,37.6,1185.6,Dunkin Official Nutrition Catalog 2026
+Dunkin,Iced Mocha Swirl Latte,Medium,24,340,56,48,11.4,Whole Milk,No added oil (standard dairy),None,44.0,1185.6,Dunkin Official Nutrition Catalog 2026
+Dunkin,Iced French Vanilla Swirl Coffee,Medium,24,180,39,36,8.6,Light Cream,No added oil (dairy fat),None,33.0,894.4,Dunkin Official Nutrition Catalog 2026
+Dunkin,Frozen Coffee with Caramel Swirl,Medium,24,680,144,138,32.9,Milk + Cream,No added oil (dairy fat),None,126.5,1268.8,Dunkin Official Nutrition Catalog 2026
+Dunkin,Cold Brew with Sweet Cold Foam,Medium,24,80,13,12,2.9,Sweet Cold Foam,No added oil (dairy fat),None,11.0,1060.8,Dunkin Official Nutrition Catalog 2026
+Peets Coffee,Iced Matcha Tea Latte,Medium,16,210,32,26,6.2,Whole Milk,No added oil (standard dairy),None,23.8,1393.6,Peets Coffee Published Nutritional Guide 2026
+Peets Coffee,Iced Matcha Latte with Oat Milk,Medium,16,230,39,31,7.4,Oat Milk (Califia Barista),Contains added oil,Sunflower oil in oat milk,28.4,1518.4,Peets Coffee Published Nutritional Guide 2026
+Peets Coffee,Iced Chai Tea Latte,Medium,16,260,46,41,9.8,Whole Milk,No added oil (standard dairy),None,37.6,1393.6,Peets Coffee Published Nutritional Guide 2026
+Peets Coffee,Iced Caramel Macchiato,Medium,16,270,38,33,7.9,Whole Milk,No added oil (standard dairy),None,30.2,1476.8,Peets Coffee Published Nutritional Guide 2026
+Peets Coffee,Iced Horchata Cold Brew Oat Latte,Medium,16,190,31,24,5.7,Oat Milk (Califia Barista),Contains added oil,Sunflower oil in oat milk,22.0,1518.4,Peets Coffee Published Nutritional Guide 2026
+Peets Coffee,Iced Brown Sugar Cold Brew Oat Latte,Medium,16,170,26,20,4.8,Oat Milk (Califia Barista),Contains added oil,Sunflower oil in oat milk,18.3,1518.4,Peets Coffee Published Nutritional Guide 2026
+Blank Street,Iced Matcha Latte (Unsweetened Base),Regular,16,130,14,0,0.0,Whole Milk,No added oil (standard dairy),None,0.0,1144.0,Blank Street Beverage Nutritional Panel 2026
+Blank Street,Iced Matcha Latte with Oat Milk,Regular,16,160,22,7,1.7,Oat Milk (Minor Figures),Contains added oil,Sunflower oil in oat milk,6.4,1310.4,Blank Street Beverage Nutritional Panel 2026
+Blank Street,Iced Golden Strawberries & Cream Matcha,Regular,16,240,36,26,6.2,Whole Milk + Strawberry Puree,No added oil (standard dairy),None,23.8,1414.4,Blank Street Beverage Nutritional Panel 2026
+Blank Street,Iced Blueberry Matcha Latte,Regular,16,220,34,24,5.7,Whole Milk + Fruit Syrup,No added oil (standard dairy),None,22.0,1414.4,Blank Street Beverage Nutritional Panel 2026
+Blank Street,Iced Pistachio Oat Latte,Regular,16,270,38,25,6.0,Oat Milk (Minor Figures) + Nut Paste,Contains added oil,Sunflower oil in oat milk,22.9,1456.0,Blank Street Beverage Nutritional Panel 2026
+Dutch Bros,Iced Green Tea Matcha Latte,Medium,24,310,47,40,9.5,2% Milk,No added oil (standard dairy),None,36.7,1248.0,Dutch Bros Nutrition Information 2026
+Dutch Bros,Iced Golden Eagle Breve,Medium,24,510,52,44,10.5,Kick Me Mix (Half-and-half),No added oil (dairy fat),None,40.3,1352.0,Dutch Bros Nutrition Information 2026
+Dutch Bros,Iced Caramelizer Mocha,Medium,24,490,58,50,11.9,Chocolate Milk,No added oil (dairy fat),None,45.9,1352.0,Dutch Bros Nutrition Information 2026
+Dutch Bros,Iced Annihilator Breve,Medium,24,470,48,41,9.8,Kick Me Mix (Half-and-half),No added oil (dairy fat),None,37.6,1352.0,Dutch Bros Nutrition Information 2026

@@ -5,7 +5,7 @@ authors:
   - family-names: "Young"
     given-names: "Tianlin"
 title: "2026 Open Japanese Hojicha Price, Sugar & Caffeine Benchmark Dataset"
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-03
 url: "https://drinkhojicha.com/benchmarks/"
 repository-code: "https://github.com/samtlyoung/hojicha-benchmark-dataset"
