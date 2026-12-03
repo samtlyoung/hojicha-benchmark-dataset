@@ -1,0 +1,25 @@
+{
+  "title": "2026 Open Japanese Hojicha Price, Sugar & Caffeine Benchmark Dataset",
+  "upload_type": "dataset",
+  "description": "Publicly auditable comparison dataset combining Japan MEXT 8th Ed. caffeine data, USDA FoodData Central references, published commercial ingredient panels, and cold-milk bench tests.",
+  "creators": [
+    {
+      "name": "HOJI Tea Science Desk",
+      "affiliation": "HOJI"
+    },
+    {
+      "name": "Young, Tianlin"
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "hojicha",
+    "tea",
+    "japanese tea",
+    "caffeine",
+    "solubility",
+    "benchmark",
+    "open data"
+  ]
+}

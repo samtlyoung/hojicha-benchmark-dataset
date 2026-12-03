@@ -1,0 +1,20 @@
+product_name,brand,format,pack_weight_g,one_time_price_usd,price_per_gram_usd,cost_per_3g_latte_usd,caffeine_mg_range,added_sugar_status,observed_date,evidence_type,source_url
+HOJI 80g Kukicha Stem Tin,HOJI,Jet-milled shaded stem powder,80,38.00,0.48,1.43,14-16,0g added sugar,2026-12-02,First-party storefront spec,https://drinkhojicha.com/products/no-02-velvet-cacao-hojicha-powder/
+HOJI 5-Second Iced Hojicha Sticks (20ct),HOJI,Cold-soluble stick pack (4g/stick),80,36.00,0.45,1.35,14-16,0g added sugar,2026-12-02,First-party storefront spec,https://drinkhojicha.com/products/5-second-iced-hojicha-sticks/
+Hojicha Co. Dark Roast Hojicha Powder,Hojicha Co.,Micro-ground leaf powder,100,25.00,0.25,0.75,15-35,0g added sugar,2026-12-02,Live retail audit,https://hojicha.co/products/hojicha-powder
+Mizuba Organic Powdered Hojicha,Mizuba Tea Co.,Micro-milled organic leaf powder,100,36.00,0.36,1.08,15-35,0g added sugar,2026-12-02,Live retail + NYC bench test,https://mizubatea.com/collections/hojicha
+Kettl Shirakawa Hojicha Powder,Kettl,Specialty milled powder,100,36.00,0.36,1.08,15-35,0g added sugar,2026-12-02,Live retail audit,https://kettl.co/collections/hojicha
+Rishi Tea Hojicha Powder,Rishi Tea,Specialty milled powder,100,77.50,0.78,2.33,15-35,0g added sugar,2026-12-02,Live retail audit,https://rishi-tea.com/search?q=hojicha
+Tezumi Uji Hojicha Powder,Tezumi,Uji milled hojicha powder,100,28.00,0.28,0.84,15-35,0g added sugar,2026-12-02,Live retail audit,https://www.tezumi.com/collections/hojicha
+Jade Leaf Barista Edition Hojicha (16oz),Jade Leaf,Bulk culinary/barista powder,454,56.99,0.13,0.38,15-35,0g added sugar,2026-12-02,Live retail audit,https://www.jadeleafmatcha.com/collections/hojicha
+Naoki Classic Roast Hojicha (50g),Naoki Matcha,Milled roasted green tea powder,50,13.99,0.28,0.84,15-35,0g added sugar,2026-12-02,Live retail audit,https://naokimatcha.com/products/hojicha
+Naoki Classic Roast Hojicha (120g),Naoki Matcha,Milled roasted green tea powder,120,26.99,0.22,0.67,15-35,0g added sugar,2026-12-02,Live retail audit,https://naokimatcha.com/products/hojicha
+Ippodo Kuki-Hojicha (Loose Stem),Ippodo Tea,Loose roasted stem tea,100,29.95,0.30,0.90,7-20,0g added sugar,2026-12-02,Live retail audit,https://ippodotea.com/collections/bancha-hojicha-genmaicha
+Sugimoto Lot HP040A Hojicha Powder,Sugimoto Tea,Micro-milled leaf powder (wholesale),227,37.95,0.17,0.50,15-35,0g added sugar,2026-12-02,First-party COA + NYC bench test,https://www.sugimotousa.com/
+Ito En Oi Ocha Instant Hojicha (Sarasara),Ito En,Spray-dried instant + dextrin,40,9.50,0.24,0.71,8-15,0g added sugar (contains dextrin),2026-12-02,Published label audit,https://itoen.com/
+AGF Blendy Stick Hojicha Latte (6ct),AGF Blendy,3-in-1 sweetened creamer sachet (9.7g),58.2,4.99,0.09,0.26,10-18,Sweetened (7.2g-7.4g carbs; sugar #1),2026-12-02,Published nutrition panel,https://agf.ajinomoto.co.jp/
+Crystal Geyser Organic Hojicha (RTD 360mL),Crystal Geyser,Bottled RTD green tea (FDC 2137739),360,2.49,0.01,N/A,10-25,0g added sugar (0g carbs),2026-12-02,USDA FoodData Central FDC 2137739,https://fdc.nal.usda.gov/food-details/2137739/nutrients
+Ippodo Sayaka Ceremonial Matcha (40g),Ippodo Tea,Ceremonial shade-grown matcha powder,40,39.00,0.98,2.93,60-80,0g added sugar,2026-12-02,Live retail audit (matcha comparator),https://ippodotea.com/collections/matcha
+The Green Teaist Hojicha Pure Green Tea,The Green Teaist,Loose roasted tea (FDC 1563163),50,14.00,0.28,0.84,7-20,0g added sugar (0g carbs),2026-12-02,USDA FoodData Central FDC 1563163,https://fdc.nal.usda.gov/food-details/1563163/nutrients
+The Green Teaist Organic Hojicha,The Green Teaist,Organic loose tea (FDC 1563164),50,16.00,0.32,0.96,7-20,0g added sugar (0g carbs),2026-12-02,USDA FoodData Central FDC 1563164,https://fdc.nal.usda.gov/food-details/1563164/nutrients
+USDA 8oz Brewed Drip Coffee Reference,USDA Reference,Brewed drip coffee (240mL),240,0.00,0.00,0.00,95,0g added sugar (black),2026-12-02,USDA FoodData Central reference,https://fdc.nal.usda.gov/
