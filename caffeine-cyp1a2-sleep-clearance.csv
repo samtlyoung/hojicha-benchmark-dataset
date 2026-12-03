@@ -1,0 +1,8 @@
+beverage_name,serving_size_oz,intake_time,bedtime,initial_caffeine_mg,fast_metabolizer_3_5h_residual_mg,avg_metabolizer_5_0h_residual_mg,slow_metabolizer_7_5h_residual_mg,exceeds_15mg_sleep_threshold,evidence_source
+Starbucks 16oz Cold Brew,16,3:00 PM,10:00 PM,205,51.3,77.7,107.5,Yes,Starbucks Published Panel 2026
+USDA 12oz Drip Coffee,12,3:00 PM,10:00 PM,142,35.5,53.8,74.5,Yes,USDA FoodData Central
+Starbucks Grande Iced Matcha,16,3:00 PM,10:00 PM,80,20.0,30.3,42.0,Yes,Starbucks Published Panel 2026
+Traditional 2g Ceremonial Matcha,8,3:00 PM,10:00 PM,68,17.0,25.8,35.7,Yes,Japan MEXT 8th Ed.
+8oz Steeped Sencha Green Tea,8,3:00 PM,10:00 PM,40,10.0,15.2,21.0,Borderline,Japan MEXT 8th Ed.
+HOJI 4g Iced Hojicha Stick,16,3:00 PM,10:00 PM,15,3.8,5.7,7.9,No,HOJI First-Party Lab Assay
+8oz Steeped Loose Hojicha,8,3:00 PM,10:00 PM,10,2.5,3.8,5.2,No,Japan MEXT 8th Ed.
